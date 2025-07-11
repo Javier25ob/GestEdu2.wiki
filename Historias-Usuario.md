@@ -13,5 +13,5 @@
 |---------------|------------------|---------------|
 | Forma         | Cumple con los requisitos requeridos | M-Rosero |
 | Completo      | Esta completo | @Javier25ob|
-| Consistente   | Cumple con el requisito | @Javier25ob|
+| Consistente   | Cumple con el requisito | @Airon21|
 
