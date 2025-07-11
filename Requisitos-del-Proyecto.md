@@ -9,7 +9,7 @@
 
 * Matrícula (única).
 
-## Promedio académico (numérico, valor inicial 0.0).
+* Promedio académico (numérico, valor inicial 0.0).
 
 * RF-004: Permitir a los estudiantes autenticarse para ver su perfil académico (promedio, materias inscritas).
 
