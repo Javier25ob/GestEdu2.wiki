@@ -5,6 +5,6 @@ Bienvenidos a la pagina de mi proyecto de aula
 
 |NOMBRE                   |ROL SCRUM                      |
 |-------------------------|-------------------------------|
-|Javier Orozco Bolaño     |Developer                      |
 |Mauricio Rosero Campo    |Scrum Master                   |
+|Javier Orozco Bolaño     |Developer                      |
 |Airon Urrutia Velasquez  |Developer                      |
