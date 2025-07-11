@@ -1,34 +1,34 @@
-Requerimientos Funcionales (RF)
-Módulo de Personas (Base)
-RF-001: El sistema debe permitir registrar datos básicos de personas (ID, nombre, apellidos, dirección). (Aplica para estudiantes y docentes).
+**Requerimientos Funcionales (RF)**
+## Módulo de Personas (Base)
+* RF-001: El sistema debe permitir registrar datos básicos de personas (ID, nombre, apellidos, dirección). (Aplica para estudiantes y docentes).
 
-RF-002: El sistema debe diferenciar entre roles: estudiante y docente.
+* RF-002: El sistema debe diferenciar entre roles: estudiante y docente.
 
-Módulo de Estudiantes
-RF-003: Registrar información específica de estudiantes:
+### Módulo de Estudiantes
+* RF-003: Registrar información específica de estudiantes:
 
 Matrícula (única).
 
 Promedio académico (numérico, valor inicial 0.0).
 
-RF-004: Permitir a los estudiantes autenticarse para ver su perfil académico (promedio, materias inscritas).
+* RF-004: Permitir a los estudiantes autenticarse para ver su perfil académico (promedio, materias inscritas).
 
 Módulo de Docentes
-RF-005: Registrar información específica de docentes:
+* RF-005: Registrar información específica de docentes:
 
 Salario (valor positivo).
 
 Profesión (lista predefinida: Ingeniero, Licenciado, etc.).
 
 Módulo de Consultas
-RF-006: Buscar personas (estudiantes/docentes) por ID, nombre o apellido.
+* RF-006: Buscar personas (estudiantes/docentes) por ID, nombre o apellido.
 
-RF-007: Mostrar perfiles completos con datos generales y específicos según el rol.
+* RF-007: Mostrar perfiles completos con datos generales y específicos según el rol.
 
 Módulo de Seguridad
-RF-008: Solo usuarios autorizados (administradores) pueden crear, editar o eliminar registros.
+* RF-008: Solo usuarios autorizados (administradores) pueden crear, editar o eliminar registros.
 
-RF-009: Estudiantes y docentes solo pueden ver/editar su propia información.
+* RF-009: Estudiantes y docentes solo pueden ver/editar su propia información.
 
 Requerimientos No Funcionales (RNF)
 Usabilidad
