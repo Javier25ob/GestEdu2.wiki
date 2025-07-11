@@ -1,1 +1,1 @@
-![Agregar imagen](C:\Users\Javie\OneDrive\Desktop\Imágenes\UML.jpg)
+![Agregar imagen](https://github.com/Javier25ob/GestEdu2/blob/main/Resources/UML.jpg)
