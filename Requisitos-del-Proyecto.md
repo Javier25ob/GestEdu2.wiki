@@ -1,4 +1,4 @@
-**Requerimientos Funcionales (RF)**
+# Requerimientos Funcionales (RF)
 ## Módulo de Personas (Base)
 * RF-001: El sistema debe permitir registrar datos básicos de personas (ID, nombre, apellidos, dirección). (Aplica para estudiantes y docentes).
 
@@ -30,7 +30,7 @@
 
 * RF-009: Estudiantes y docentes solo pueden ver/editar su propia información.
 
-## Requerimientos No Funcionales (RNF)
+# Requerimientos No Funcionales (RNF)
 Usabilidad
 * RNF-001: Interfaz intuitiva con roles diferenciados (estudiante, docente, admin).
 
